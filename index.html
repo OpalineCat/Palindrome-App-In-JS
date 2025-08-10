@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <title>
+            National Book Lovers Day
+        </title>
+    </head>
+    <body>
+        <center>
+            <h1>
+                📖National Book Lovers Day!!📖
+            </h1>
+        </center>
+        <img src="https://nationaltoday.com/wp-content/uploads/2020/08/Book-Lovers-1-1200x834.jpg" alt="img">
+        <p>Books are the purest form of escapism.  They can take you to any time, place, or culture.  In honor of National Book Lovers Day August 9, we put away our smartphones, pull out a good book and simply read. (Well, an audiobook will suffice too.) From clay tablets  to today’s eBooks, literature has played a crucial role in preserving cultures, educating the masses, and storytelling. Thanks to Johannes Gutenberg’s 15th-century printing press, anyone, not just royalty, monks or landed gentry, could read and own books.  But, alas, there was no overnight shipping. Today,  join a book club or re-read a favorite novel because National Book Lovers Day rocks! </p>
+        <h2>
+            Lets Play A Game About Palindromes
+        </h2>
+        <code>
+            A palindrome is a word, phrase, or sequence that reads the same backwards as forwards, e.g. madam or nurses run.
+        </code>
+        <br>
+        <br>
+        <button onclick="check()">Click To Play</button>
+        <script>
+            function check(){
+                var input = prompt("Enter a word from a storybook to check if it is a palindrome or not.");
+                var Mystring=input.replace(/[^A-Z 0-9]/ig,"").toLowerCase();
+                var reversedinput = Mystring.split('').reverse().join('');
+                if(input === reversedinput){
+                    alert("The given word is a palindrome");
+                }
+                else {
+                    alert("The given word is not a palindrome.")
+                }
+
+            }
+        </script>
+    </body>
+</html>
